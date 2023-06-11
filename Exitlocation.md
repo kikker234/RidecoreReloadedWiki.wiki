@@ -7,4 +7,5 @@ _Note: when the exitlocation is not specified the player just gets dismounted an
 ### Set
 To set the exitlocation run the following command:
 `/exitlocation set <ride>`
+
 _Note: if the exitlocation is already set it gets overwritten_
